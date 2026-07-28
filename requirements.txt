@@ -1,4 +1,4 @@
 streamlit
 joblib
 numpy
-sklearn
+sklearn>=10.14.0
